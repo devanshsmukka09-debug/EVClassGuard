@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVClassGuard | EV Code Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>EVClassGuard</h2>
+    <p class="sub">INTELLIGENT CODE ANALYSIS</p>
+
+    <nav>
+        <a class="active" href="/">Dashboard</a>
+        <a href="#analyzer">Code Analyzer</a>
+        <a href="#results">Analysis Reports</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        LLVM POWERED<br>
+        VERSION 1.0
+    </div>
+</div>
+
+<main>
+    <header>
+        <div>
+            <h1>EV Software Analyzer</h1>
+            <p>Analyze your electric vehicle C++ applications.</p>
+        </div>
+        <span class="status">● LLVM ONLINE</span>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <p>ENGINE</p>
+            <h2>LLVM</h2>
+            <span>Compiler Analysis</span>
+        </div>
+
+        <div class="card">
+            <p>EV COMPONENTS</p>
+            <h2>03</h2>
+            <span>Battery, Motor, Charger</span>
+        </div>
+
+        <div class="card">
+            <p>ANALYSIS ENGINE</p>
+            <h2>ACTIVE</h2>
+            <span>Custom LLVM Pass</span>
+        </div>
+    </section>
+
+    <section class="panel" id="analyzer">
+        <h2>Upload C++ Source Code</h2>
+        <p>Select your EV application source file for analysis.</p>
+
+        <div class="upload">
+            <input type="file" id="fileInput" accept=".cpp">
+            <p id="fileName">Choose a .cpp file</p>
+        </div>
+
+        <button id="analyzeBtn">Analyze EV Code</button>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="panel" id="results">
+        <h2>Analysis Results</h2>
+
+        <div class="result-cards">
+            <div class="result-card">
+                <span>Functions</span>
+                <h2 id="functions">0</h2>
+            </div>
+
+            <div class="result-card">
+                <span>OOP Structures</span>
+                <h2 id="oop">0</h2>
+            </div>
+
+            <div class="result-card">
+                <span>EV Methods</span>
+                <h2 id="ev">0</h2>
+            </div>
+        </div>
+
+        <h3>LLVM Analysis Report</h3>
+        <pre id="report">Your analysis results will appear here.</pre>
+    </section>
+
+    <footer>
+        EVClassGuard | LLVM Based EV Software Analysis
+    </footer>
+</main>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
