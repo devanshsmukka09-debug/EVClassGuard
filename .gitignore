@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+backend/venv/
+
+# LLVM build files
+build/
+*.ll
+*.o
+*.so
+
+# Temporary files
+*.tmp
+.DS_Store
